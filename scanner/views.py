@@ -8,7 +8,6 @@ from django.conf import settings
 from pathlib import Path
 from pyzbar.pyzbar import decode
 from PIL import Image
-from pyzbar.pyzbar import zbar_library
 # Create your views here.
 def generate_qr(req):
     qr_image_url=None
