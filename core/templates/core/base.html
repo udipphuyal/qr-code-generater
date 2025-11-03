@@ -8,12 +8,7 @@
     <title>{%block title%}{%endblock%}</title>
 </head>
 <body>
-    <nav>
-        <li><a href="{% url 'home'%}">Home</a></li>
-        <li><a href="{% url 'generate_qr'%}">Generate QR</a></li>
-        <li><a href="{% url 'scan_qr'%}">Scan QR</a></li>
-      
-    </nav>
+{% include 'core/_nav.html' %}
     <h1 class="main-heading">Phuyal Petrol Pump Payment</h1>
     {%block content%}{% endblock%}
 </body>
